@@ -1,0 +1,16 @@
+
+# Compiled C programs
+*.exe
+*.out
+*.o
+
+# Temporary files
+*.tmp
+tempCodeRunnerFile.c
+
+# VS Code settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db

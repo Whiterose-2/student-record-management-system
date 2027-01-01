@@ -1,0 +1,17 @@
+========== STUDENT RESULT REPORT ==========
+Roll Number : 101
+Student Name: Test1
+Age         : 22
+-------------------------------------------
+Subject 1: 19.00 / 100
+Subject 2: 65.00 / 100
+Subject 3: 95.00 / 100
+Subject 4: 48.00 / 100
+Subject 5: 68.00 / 100
+-------------------------------------------
+Total Marks : 295.00 / 500
+Average     : 59.00
+Percentage  : 59.00%
+Grade       : F
+Status      : Fail
+===========================================

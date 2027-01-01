@@ -1,0 +1,17 @@
+========== STUDENT RESULT REPORT ==========
+Roll Number : 104
+Student Name: test one
+Age         : 22
+-------------------------------------------
+Subject 1: 98.00 / 100
+Subject 2: 95.00 / 100
+Subject 3: 96.00 / 100
+Subject 4: 92.00 / 100
+Subject 5: 50.00 / 100
+-------------------------------------------
+Total Marks : 431.00 / 500
+Average     : 86.20
+Percentage  : 86.20%
+Grade       : B
+Status      : Pass
+===========================================
